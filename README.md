@@ -1,6 +1,6 @@
-# Trees_DSA 🌳
+# Binary-Search-Tree 🌳
 
-Personal DSA practice repository for Binary Search Tree (BST) — implemented from scratch in Python with detailed notes and dry runs.
+DSA practice repository for Binary Search Tree (BST) — implemented from scratch in Python with detailed notes and dry runs.
 
 ---
 
